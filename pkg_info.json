@@ -1,0 +1,8 @@
+{
+  "filename": "mogene20stprobeset.db_8.8.0.tar.gz",
+  "maintainer": "Biocore Package Maintainer <maintainer@bioconductor.org>",
+  "package": "mogene20stprobeset.db",
+  "source_ver": "src/contrib/mogene20stprobeset.db_8.8.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/mogene20stprobeset.db_8.8.0.tar.gz",
+  "version": "8.8.0"
+}
